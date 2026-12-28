@@ -1,0 +1,14 @@
+{
+  "name": "makefun-predicted-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun predicted-stocks-week-01 live paper trading bot (Node 22 stdlib only, zero dependencies)",
+  "scripts": {
+    "bot": "node bot.mjs",
+    "check-feed": "node bot.mjs --check-feed"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
